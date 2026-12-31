@@ -5,9 +5,10 @@ description = "REDTeam toolkit for lab-only reconnaissance, initial access simul
 authors = ["The MadDoG.tmdg"]
 license = "UNLICENSED"
 readme = "README.md"
-homepage = ""
-repository = ""
+homepage = "https://github.com/teremuhamblin/REDTeam"
+repository = "https://github.com/teremuhamblin/REDTeam"
 keywords = ["redteam", "security", "recon", "phishing", "pentest", "lab"]
+packages = [{include = "rtops"}]
 
 [tool.poetry.dependencies]
 python = "^3.11"
