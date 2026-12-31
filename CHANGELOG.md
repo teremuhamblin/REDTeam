@@ -1,3 +1,9 @@
+# Changelog
+
+## [1.1.0] - 2026-12-31
+
+Version supérieure, liaison BLUETeam.
+
 ###### CHANGELOG.md >> markdown 
 # 📝 REDTeam
 >Historique complet des versions (v1.0 → v10.0)  

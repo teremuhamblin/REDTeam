@@ -188,3 +188,8 @@ Ces actions sont illégales et strictement interdites :
 <br/>
 
 </div>
+
+
+## 🔴 Version v1.1.0
+
+- [Écosystème BLUETeam](docs/ECOSYSTEME-BLUE-RED.md)
