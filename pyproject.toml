@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "redteam-rtops"
-version = "1.0.0"
+version = "1.1.0"
 description = "REDTeam toolkit for lab-only reconnaissance, initial access simulation, lateral movement and persistence."
 authors = ["The MadDoG.tmdg"]
 license = "UNLICENSED"
@@ -66,3 +66,16 @@ extend-ignore = ["E203", "W503"]
 python_version = 3.11
 ignore_missing_imports = true
 strict = false
+
+# -----------------------------
+# PYTEST
+# -----------------------------
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+
+
+
+
+
