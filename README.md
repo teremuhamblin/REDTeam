@@ -1,5 +1,6 @@
 ###### README.md >> markdown
 [![Security Scan](https://github.com/teremuhamblin/REDTeam/actions/workflows/security-scan.yml/badge.svg)](https://github.com/teremuhamblin/REDTeam/actions/workflows/security-scan.yml)
+
 # 🔴 REDTeam
 [![Updated](https://img.shields.io/badge/Updated-2026--05--30-8B0000?style=for-the-badge&logoColor=white)](https://github.com/rawfilejson/awesome-osint-arsenal)
 >Operations Framework (RTOPS)
@@ -193,3 +194,4 @@ Ces actions sont illégales et strictement interdites :
 ## 🔴 Version v1.1.0
 
 - [Écosystème BLUETeam](docs/ECOSYSTEME-BLUE-RED.md)
+[![CI](https://github.com/teremuhamblin/REDTeam/actions/workflows/ci.yml/badge.svg)](https://github.com/teremuhamblin/REDTeam/actions/workflows/ci.yml)
