@@ -15,7 +15,7 @@ python = "^3.11"
 click = "^8.1"
 requests = "2.33.0"
 PyYAML = "^6.0"
-cryptography = "48.0.1"
+cryptography ="49.0.0"
 
 [tool.poetry.dev-dependencies]
 pytest = "9.0.3"
@@ -25,6 +25,7 @@ flake8 = "^6.1"
 mypy = "^1.5"
 build = "^1.1"
 sphinx = "^7.2"
+docutils = "0.23.1"
 
 [tool.poetry.scripts]
 rtops = "rtops.cli:main"
