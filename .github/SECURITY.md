@@ -1,56 +1,40 @@
-🛡️ 2. SECURITY.md
+# Politique de sécurité — REDTeam
 
-`markdown
+La sécurité du projet est une priorité. Merci de contribuer à maintenir un environnement sûr et responsable.
 
-🔐 Politique de sécurité — REDTeam
+## Versions supportées
 
-La sécurité du projet est une priorité.  
-Merci de contribuer à maintenir un environnement sûr et responsable.
+| Version | Supportée |
+| --- | --- |
+| v1.1.x | ✅ |
+| < v1.1.0 | ❌ |
 
----
-
-🐛 Signaler une vulnérabilité
+## Signaler une vulnérabilité
 
 Si tu identifies une faille :
 
-1. Ne crée pas d’issue publique.
-2. Contacte directement les mainteneurs :
-   - Email : à définir
+1. Ne crée pas d'issue publique.
+2. Utilise le **signalement privé de vulnérabilité** GitHub : onglet **Security and quality** du dépôt → **Report a vulnerability** (https://github.com/teremuhamblin/REDTeam/security/advisories/new).
 3. Fournis :
-   - Description détaillée
-   - Étapes de reproduction
-   - Impact potentiel
-   - Correctif proposé (si possible)
+   - une description détaillée ;
+   - les étapes de reproduction ;
+   - l'impact potentiel ;
+   - un correctif proposé, si possible.
 
----
+## Analyse interne
 
-🧪 Analyse interne
+Les mainteneurs s'engagent à :
 
-Les mainteneurs s’engagent à :
+- accuser réception sous 48 h ;
+- analyser sous 7 jours ;
+- proposer un correctif selon la sévérité.
 
-- Accuser réception sous 48h
-- Analyser sous 7 jours
-- Proposer un correctif selon la sévérité
+## Ce qui ne doit jamais être soumis
 
----
+- Secrets, jetons, mots de passe ou clés privées (la protection contre les secrets et la push protection sont activées).
+- Données personnelles de tiers.
+- Code ou contenu destiné à un usage hors environnement de laboratoire autorisé.
 
-🚫 Ce qui ne doit jamais être soumis
+## Protections activées sur ce dépôt
 
-- Exploits réels non contrôlés
-- Données personnelles
-- Payloads dangereux non isolés
-- Informations opérationnelles sensibles
-
----
-
-🛠️ Bonnes pratiques
-
-- Utiliser .env pour les secrets (jamais commit)
-- Vérifier les dépendances :
-  `
-  pip-audit
-  `
-- Respecter les règles d’OpSec du dossier docs/opsec.md
-`
-
----
+Dependabot (alertes, malware, security updates groupées, version updates hebdomadaires), CodeQL (Python et GitHub Actions), secret scanning avec push protection, dependency graph et signalement privé de vulnérabilité.
