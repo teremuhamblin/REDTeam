@@ -1,7 +1,14 @@
 rich==13.7.1
 click==8.1.7
-requests==2.32.3
+requests==2.33.0
 pyyaml==6.0.1
 jsonschema==4.22.0
 tqdm==4.66.4
-cryptography==41.0.0
+cryptography==48.0.1
+
+
+
+
+
+
+
