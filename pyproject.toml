@@ -13,13 +13,13 @@ packages = [{include = "rtops"}]
 [tool.poetry.dependencies]
 python = "^3.11"
 click = "^8.1"
-requests = "^2.31"
+requests = "2.33.0"
 PyYAML = "^6.0"
-cryptography = "^41.0"
+cryptography = "48.0.1"
 
 [tool.poetry.dev-dependencies]
-pytest = "^7.4"
-black = "^24.3"
+pytest = "9.0.3"
+black = "26.10.1"
 ruff = "^0.12"
 flake8 = "^6.1"
 mypy = "^1.5"
