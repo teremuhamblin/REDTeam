@@ -1,4 +1,5 @@
 ###### README.md >> markdown
+[![CI](https://github.com/teremuhamblin/REDTeam/actions/workflows/ci.yml/badge.svg)](https://github.com/teremuhamblin/REDTeam/actions/workflows/ci.yml)
 [![Security Scan](https://github.com/teremuhamblin/REDTeam/actions/workflows/security-scan.yml/badge.svg)](https://github.com/teremuhamblin/REDTeam/actions/workflows/security-scan.yml)
 
 # 🔴 REDTeam
