@@ -24,7 +24,7 @@ ruff = "^0.12"
 flake8 = "^6.1"
 mypy = "^1.5"
 build = "^1.1"
-sphinx = "^7.2"
+sphinx = ">=8.3"
 docutils = "0.23.1"
 
 [tool.poetry.scripts]
