@@ -4,7 +4,7 @@ requests==2.33.0
 pyyaml==6.0.1
 jsonschema==4.22.0
 tqdm==4.66.4
-cryptography==48.0.1
+cryptography==49.0.0
 
 
 
