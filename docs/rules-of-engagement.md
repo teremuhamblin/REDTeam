@@ -56,3 +56,14 @@ Elles garantissent la conformité légale, la sécurité et la maîtrise des ris
 
 ## 🔚 Conclusion
 Les RoE assurent que les opérations Red Team restent **contrôlées**, **légales**, **éthiques** et **sécurisées**.
+
+
+## Checklist avant tout exercice
+
+- [ ] Autorisation écrite du propriétaire de l'environnement, datée et signée.
+- [ ] Périmètre explicite : systèmes inclus, systèmes exclus et fenêtre horaire.
+- [ ] Contact d'escalade joignable pendant toute la durée de l'exercice.
+- [ ] Critère d'arrêt immédiat défini en cas d'impact imprévu.
+- [ ] Modalités de restitution et de suppression des artefacts convenues à l'avance.
+
+Sans ces cinq éléments, l'exercice ne démarre pas.
